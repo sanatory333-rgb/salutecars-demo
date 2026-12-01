@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0f12">
+  <meta name="description" content="Автомайданчик SaluteCars.dp у Дніпрі: продаж авто, терміновий автовикуп 24/7 та евакуатор.">
+  <title>SaluteCars.dp — авто, автовикуп та евакуатор у Дніпрі</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Salute Cars на головну">
+      <span class="brand-mark">S</span>
+      <span class="brand-copy">SALUTE CARS<span>• DP</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Головна навігація">
+      <a href="#cars">Авто в наявності</a>
+      <a href="#buyout">Автовикуп 24/7</a>
+      <a href="#tow">Евакуатор</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <button class="button button-outline owner-open" type="button">🔐 Кабінет власника</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> ДНІПРО • ПРАЦЮЄМО 24/7</p>
+        <h1>Авто по низу ринку,<br>терміновий автовикуп<br>та евакуатор у Дніпрі</h1>
+        <p class="hero-lead">Викуп усіх марок 24/7 по Дніпру та області. Авто на ходу, під ремонт, після ДТП/прильотів та на єврономерах. Майданчик: вул. Каштанова, 29.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#cars">Дивитись авто <span>↘</span></a>
+          <a class="button button-dark" href="#buyout">Продати авто (Викуп)</a>
+          <a class="button button-ghost" href="#tow">🚛 Евакуатор 24/7</a>
+        </div>
+        <div class="hero-proof"><span>⚡ Швидка оцінка</span><span>◈ Гроші одразу</span><span>✓ Чесна ціна</span></div>
+      </div>
+      <div class="hero-stamp"><b>24/7</b><span>НА ЗВ’ЯЗКУ<br>З ТОБОЮ</span></div>
+      <a class="hero-scroll" href="#cars">ГОРТАЙТЕ НИЖЧЕ <span>↓</span></a>
+    </section>
+
+    <section class="section inventory" id="cars">
+      <div class="section-heading">
+        <div><p class="eyebrow">ПЕРЕВІРЕНІ АВТО В ДНІПРІ</p><h2>Авто в наявності<span class="accent">.</span></h2></div>
+        <a class="text-link" href="https://t.me/salutecarsdp" target="_blank" rel="noopener">Усі авто в Telegram ↗</a>
+      </div>
+      <div class="filters">
+        <div class="filter-group" aria-label="Фільтр за ціною">
+          <button class="filter-chip active" data-price="all">Всі ціни</button>
+          <button class="filter-chip" data-price="under3000">До $3 000</button>
+          <button class="filter-chip" data-price="3000-10000">$3 000 – $10 000</button>
+          <button class="filter-chip" data-price="10000-20000">$10 000 – $20 000</button>
+        </div>
+        <label class="select-wrap"><span class="sr-only">Стан автомобіля</span>
+          <select id="status-filter">
+            <option value="all">Всі стани</option>
+            <option value="На ходу">На ходу</option>
+            <option value="Під ремонт / ДТП">Під ремонт / ДТП</option>
+            <option value="Єврономери 🇪🇺">Єврономери 🇪🇺</option>
+          </select>
+        </label>
+      </div>
+      <div class="cars-grid" id="cars-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>За цими фільтрами авто не знайдено. <a href="https://t.me/salutecarsdp" target="_blank" rel="noopener">Запитайте менеджера</a> — підберемо варіант.</p>
+      <div class="inventory-footer"><span><i class="live-dot"></i> Оновлюємо наявність щодня</span><a class="button button-outline" href="https://t.me/salutecarsdp" target="_blank" rel="noopener">Більше авто в Telegram ↗</a></div>
+    </section>
+
+    <section class="section buyout-section" id="buyout">
+      <div class="buyout-copy">
+        <p class="eyebrow">ПОТРІБНІ ГРОШІ СЬОГОДНІ?</p>
+        <h2>Викупимо ваше авто.<br><span class="accent">Без зайвих питань.</span></h2>
+        <p>Платимо одразу. Виїжджаємо по Дніпру та області. Беремо авто в будь-якому стані: на ходу, після ДТП, під ремонт, після прильотів та на єврономерах.</p>
+        <ul class="check-list"><li>Оцінка за 10 хвилин</li><li>Готівка або переказ одразу</li><li>Заберемо евакуатором</li></ul>
+        <div class="contact-buttons"><a class="button button-primary" href="https://t.me/SALUTECARSDP_dp" target="_blank" rel="noopener">Написати @SALUTECARSDP_dp ↗</a><a class="button button-outline" href="https://t.me/XUC_S" target="_blank" rel="noopener">Написати @XUC_S ↗</a></div>
+      </div>
+      <form class="lead-form" id="buyout-form">
+        <span class="form-kicker">БЕЗКОШТОВНА ОЦІНКА</span><h3>Скільки коштує ваше авто?</h3>
+        <label>Марка та модель<input name="car" placeholder="Наприклад, Volkswagen Passat" required></label>
+        <label>Стан автомобіля<select name="condition"><option>На ходу</option><option>Під ремонт / після ДТП</option><option>Єврономери</option><option>Інше</option></select></label>
+        <label>Ваш номер телефону<input name="phone" type="tel" placeholder="+38 (___) ___-__-__" required></label>
+        <button class="button button-primary button-wide" type="submit">Отримати оцінку →</button>
+        <small>Натискаючи кнопку, ви погоджуєтесь на зв’язок з менеджером.</small>
+      </form>
+    </section>
+
+    <section class="tow-section" id="tow">
+      <div class="tow-inner">
+        <div class="tow-badge">24<span>/7</span></div>
+        <div class="tow-copy"><p class="eyebrow">ЗАСТРЯГЛИ? МИ ВЖЕ ЇДЕМО</p><h2>Евакуатор у Дніпрі<br>та області</h2><p>Швидкий виїзд, безпечне завантаження та чесна ціна. Легкові, позашляховики, авто після ДТП.</p></div>
+        <form class="tow-form" id="tow-form"><label>Звідки забрати авто?<input name="location" placeholder="Вкажіть адресу або район" required></label><label>Ваш номер<input name="phone" type="tel" placeholder="+38 (___) ___-__-__" required></label><button class="button button-primary button-wide" type="submit">Викликати евакуатор →</button></form>
+      </div>
+      <div class="tow-call"><span>ТЕРМІНОВО? ДЗВОНІТЬ — ВІДПОВІМО ОДРАЗУ</span><div><a href="tel:+380682681024">068 268 10 24</a><a href="tel:+380732459637">073 245 96 37</a></div></div>
+    </section>
+
+    <section class="section contacts-section" id="contacts">
+      <div class="section-heading"><div><p class="eyebrow">МИ ПОРУЧ</p><h2>Заїжджайте на майданчик<span class="accent">.</span></h2></div><a class="button button-outline" href="https://maps.app.goo.gl/SjQ54nDmHFcJPve28?g_st=ic" target="_blank" rel="noopener">Прокласти маршрут ↗</a></div>
+      <div class="contacts-layout">
+        <div class="contact-card"><span class="contact-icon">⌖</span><h3>Наш майданчик</h3><p>м. Дніпро, вул. Каштанова, 29</p><a href="https://maps.app.goo.gl/SjQ54nDmHFcJPve28?g_st=ic" target="_blank" rel="noopener">Відкрити в Google Maps ↗</a></div>
+        <div class="contact-card"><span class="contact-icon">☎</span><h3>Телефони</h3><div class="phone-list"><a href="tel:+380682681024">068 268 10 24</a><a href="tel:+380732459637">073 245 96 37</a><a href="tel:+380631164576">063 116 45 76</a><a href="tel:+380936401691">093 640 16 91</a></div></div>
+        <div class="contact-card"><span class="contact-icon">↗</span><h3>Ми в соцмережах</h3><div class="social-links"><a href="https://t.me/SALUTECARSDP_dp" target="_blank" rel="noopener">Telegram менеджер ↗</a><a href="https://t.me/XUC_S" target="_blank" rel="noopener">Telegram автовикуп ↗</a><a href="https://t.me/salutecarsdp" target="_blank" rel="noopener">Telegram канал ↗</a><a href="https://instagram.com/salutecars.dp" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">S</span><span class="brand-copy">SALUTE CARS<span>• DP</span></span></a><p>Авто. Викуп. Евакуатор. На зв’язку 24/7.</p><span>© <span id="year"></span> SaluteCars.dp</span></footer>
+
+  <dialog class="modal" id="owner-modal"><button class="modal-close" type="button" aria-label="Закрити">×</button><div id="login-view"><p class="eyebrow">ДОСТУП ДЛЯ ВЛАСНИКА</p><h2>Кабінет власника</h2><form id="login-form"><label>Пароль<input name="password" type="password" placeholder="Введіть пароль" required></label><button class="button button-primary button-wide" type="submit">Увійти →</button><small>Демо-пароль: <b>1234</b></small><p class="form-error" id="login-error" hidden>Невірний пароль.</p></form></div><div id="admin-view" hidden><p class="eyebrow">КЕРУВАННЯ ОГОЛОШЕННЯМИ</p><h2>Додати авто</h2><form id="car-form" class="admin-form"><label>Марка та модель<input name="title" required placeholder="Наприклад, BMW 320d"></label><div class="form-row"><label>Ціна, $<input name="price" type="number" min="1" required></label><label>Об’єм, л<input name="engine" type="number" min="0" step="0.1" placeholder="2.0"></label></div><div class="form-row"><label>Паливо<select name="fuel"><option>Бензин</option><option>Дизель</option><option>Газ</option><option>Електро</option></select></label><label>Стан<select name="status"><option>На ходу</option><option>Під ремонт / ДТП</option><option>Єврономери 🇪🇺</option></select></label></div><label>Фото автомобіля<input name="photo" type="file" accept="image/*"></label><button class="button button-primary button-wide" type="submit">Додати в каталог +</button><p class="form-error" id="admin-error" hidden></p></form><h3 class="admin-list-title">Ваші оголошення</h3><div id="admin-list" class="admin-list"></div><button id="logout-button" class="text-button" type="button">Вийти з кабінету</button></div></dialog>
+  <dialog class="modal detail-modal" id="detail-modal"><button class="modal-close" type="button" aria-label="Закрити">×</button><div id="detail-content"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
